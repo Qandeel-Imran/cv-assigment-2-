@@ -1,0 +1,11 @@
+names:
+- car
+- person
+- truck
+- bus
+- motorcycle
+- bicycle
+path: ./dataset
+test: images/test-dev
+train: images/train
+val: images/val

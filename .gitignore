@@ -1,0 +1,8 @@
+*.zip
+.venv/
+__pycache__/
+dataset/
+video.avi
+yolov8n.pt
+hf
+run/adapt/weights/
